@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Mighty Cube</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h1>SUPER MIGHTY CUBE</h1>
+            <div class="game-stats">
+                <div class="stat">
+                    <span class="label">SCORE:</span>
+                    <span id="score">000000</span>
+                </div>
+                <div class="stat">
+                    <span class="label">COINS:</span>
+                    <span id="coins">0</span>
+                </div>
+                <div class="stat">
+                    <span class="label">LIVES:</span>
+                    <span id="lives">3</span>
+                </div>
+                <div class="stat">
+                    <span class="label">LEVEL:</span>
+                    <span id="level">1-1</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="game-screen">
+            <canvas id="gameCanvas" width="800" height="600"></canvas>
+            <div class="controls-info">
+                <p>Use ARROW KEYS to move, SPACEBAR to jump</p>
+                <p>Press P to pause, R to restart</p>
+            </div>
+        </div>
+        
+        <div class="game-overlay" id="gameOverlay">
+            <div class="overlay-content">
+                <h2 id="overlayTitle">SUPER MIGHTY CUBE</h2>
+                <p id="overlayMessage">Press SPACE to start!</p>
+                <button id="startButton" class="game-button">START GAME</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html> 
